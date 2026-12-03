@@ -49,3 +49,21 @@ foreach (["$root/features/apple-watch/index.html", "$root/blog/best-gym-app-for-
   if (strpos($s, 'class="aw6"') === false) { $p = strpos($s, '<h2'); if ($p !== false) $s = substr($s, 0, $p) . strip(array_keys($W), $W) . "\n" . substr($s, $p); }
   save($f, $o, $s, $bk);
 }
+
+// 4. the same two pages in the five other site languages, with the lines in that language
+$T = [
+ 'es' => ['El entrenamiento de hoy', 'Registra la serie', 'El temporizador de descanso', 'Entrenamiento completado', 'Las comidas de hoy', 'Pasos, puntos y racha'],
+ 'pt' => ['O treino de hoje', 'Registe a série', 'O temporizador de descanso', 'Treino concluído', 'As refeições de hoje', 'Passos, pontos e sequência'],
+ 'fr' => ["L'entraînement du jour", 'Notez la série', 'Le minuteur de repos', 'Entraînement terminé', 'Les repas du jour', 'Pas, points et série de jours'],
+ 'de' => ['Das Training von heute', 'Satz eintragen', 'Der Pausentimer', 'Training abgeschlossen', 'Die Mahlzeiten von heute', 'Schritte, Punkte und Serie'],
+ 'ja' => ['今日のトレーニング', 'セットを記録', '休憩タイマー', 'トレーニング完了', '今日の食事', '歩数、ポイント、連続日数'],
+];
+foreach ($T as $lang => $caps) {
+  $WL = []; $i = 0; foreach ($W as $k => $v) { $WL[$k] = [$caps[$i], 'AGUNA, Apple Watch: ' . $caps[$i]]; $i++; }
+  foreach (["$root/$lang/features/apple-watch/index.html", "$root/$lang/blog/best-gym-app-for-apple-watch/index.html"] as $f) {
+    if (!is_file($f)) { echo "NO FILE $f\n"; continue; }
+    $s = $o = file_get_contents($f);
+    if (strpos($s, 'class="aw6"') === false) { $p = strpos($s, '<h2'); if ($p !== false) $s = substr($s, 0, $p) . strip(array_keys($WL), $WL) . "\n" . substr($s, $p); }
+    save($f, $o, $s, $bk);
+  }
+}
