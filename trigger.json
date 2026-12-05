@@ -1,4 +1,4 @@
 {
-  "why": "2.0.9 #2 (app main 34a71f9): THE APP OPENS ON iOS 27. Builds 559 and 560 had no UIScene life cycle with the iOS 27 SDK and iOS 27 closed them at launch (user crash report 2 Dec, 2.0.8 build 560, iOS 27.2.1). This build adds the scene life cycle and ops/ios/simcheck.sh, which opens the built app on the newest iPhone simulator before the archive. Also: the look says what can be tapped, exercise stills are WebP. 258 gates run on the tree, 257 passed, the one gate with a stale .png pattern corrected and passing. TestFlight only, under King's standing approval of 2 Oct 2026: \"I approve you to start Codemagic builds yourself ... uploading to TestFlight only ... You still need my permission per build before submitting to App Review.\" Nothing is with Apple (2.0.8 READY_FOR_SALE, iris read 2 Dec).",
-  "requested": "2026-12-02T18:42Z"
+  "why": "2.0.10 #1 (app main 5b06281): 3 days free on the yearly plan, shown only to an eligible Apple ID, the free workout steps aside next to it. King, 5 Dec 2026: 'lets do a 3day free trial on the yearly plan only' and 'Submit to ASC when you're done with everything'. 260 gates passed on the tree (new-user-e2e passed alone). Nothing is with Apple (2.0.9 READY_FOR_SALE, iris read 5 Dec).",
+  "requested": "2026-12-05T21:35Z"
 }
