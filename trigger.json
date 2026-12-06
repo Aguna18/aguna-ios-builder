@@ -1,4 +1,4 @@
 {
-  "why": "2.0.10 #1 (app main 5b06281): 3 days free on the yearly plan, shown only to an eligible Apple ID, the free workout steps aside next to it. King, 5 Dec 2026: 'lets do a 3day free trial on the yearly plan only' and 'Submit to ASC when you're done with everything'. 260 gates passed on the tree (new-user-e2e passed alone). Nothing is with Apple (2.0.9 READY_FOR_SALE, iris read 5 Dec).",
-  "requested": "2026-12-05T21:35Z"
+  "why": "2.0.10 #2 (app main d064f1f): everything for 2.0.10 in one build. The five trial improvements, the free first workout on a rest day, Home and Trackers, Meals showing the meals, and the coach the member can ask (text, one-tap fit to the gym's equipment, a photo of a machine). King, 6 Dec 2026: 'every single improvement is supposed to go into this fucking build', 'build it dude'. 263 gates passed on the tree (new-user-e2e passed alone). Nothing is with Apple: 2.0.10 was pulled by the developer before review (DEVELOPER_REJECTED, iris read 6 Dec), 2.0.9 is READY_FOR_SALE.",
+  "requested": "2026-12-06T14:40Z"
 }
