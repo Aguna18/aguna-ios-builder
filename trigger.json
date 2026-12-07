@@ -1,4 +1,4 @@
 {
-  "why": "2.0.12 #1 (app main 878cd08): What's new rewritten for this version (coach, gym photo, coach change is for that day), the Workout page says a coach change is for today only, No gym today? on Home is a glass pill. King, 7 Dec 2026: 'i want the fix to go with this submission, no other submissions this week hopefully'. 266 gates run on the commit (probe-new-user-e2e passed run alone). Nothing is with Apple: 2.0.11 is READY_FOR_SALE.",
-  "requested": "2026-12-07T18:55Z"
+  "why": "2.0.12 #2 (app main a28dab6): 2.0.12 #1 plus AGUNA's own notification sound on every reminder (iPhone bundle, Android channel) and the review_ask journey row. King, 7 Dec 2026 19:33: 'i want the app notifications to have a sound ... everything will go in this submission'; 20:06: 'submit when done with EVERYTHING in asc'. 267 gates run on a28dab6 (probe-new-user-e2e passed run alone). Nothing is with Apple: 2.0.11 is READY_FOR_SALE, 2.0.12 is PREPARE_FOR_SUBMISSION.",
+  "requested": "2026-12-07T22:40Z"
 }
