@@ -1,4 +1,4 @@
 {
-  "why": "2.0.10 #4 (app main 9c9fa82): everything for 2.0.10 in one build. Adds to #3 (build 565, never attached): the free first workout has the coach on the Workout page, capped at 3 questions. King, 6 Dec 2026: 'hope theyre able to see /use it, even if its capped'. 263 gates passed on cb764dd (new-user-e2e alone; the rebase added only ops/ios/last-result.txt). Nothing is with Apple: 2.0.10 is DEVELOPER_REJECTED (pulled before review), 2.0.9 READY_FOR_SALE.",
-  "requested": "2026-12-06T18:00Z"
+  "why": "2.0.11 #1 (app main de2d98e): the same app as 2.0.10 build 566 with the version moved to 2.0.11, so the App Store listing can carry the screenshots and header re-shot from the 2.0.10 screens (a live version's screenshots are locked). King, 7 Dec 2026: 'why didnt you change the goal onboarding home, meals, trackers, every screen you redesigned to fit how it is', then 'Submit when done with everything'. 264 gates passed on de2d98e. Nothing is with Apple: 2.0.10 is READY_FOR_SALE, 2.0.11 is PREPARE_FOR_SUBMISSION with no build.",
+  "requested": "2026-12-07T05:50Z"
 }
