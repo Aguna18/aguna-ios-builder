@@ -1,4 +1,4 @@
 {
-  "why": "2.0.11 #1 (app main de2d98e): the same app as 2.0.10 build 566 with the version moved to 2.0.11, so the App Store listing can carry the screenshots and header re-shot from the 2.0.10 screens (a live version's screenshots are locked). King, 7 Dec 2026: 'why didnt you change the goal onboarding home, meals, trackers, every screen you redesigned to fit how it is', then 'Submit when done with everything'. 264 gates passed on de2d98e. Nothing is with Apple: 2.0.10 is READY_FOR_SALE, 2.0.11 is PREPARE_FOR_SUBMISSION with no build.",
-  "requested": "2026-12-07T05:50Z"
+  "why": "2.0.12 #1 (app main 878cd08): What's new rewritten for this version (coach, gym photo, coach change is for that day), the Workout page says a coach change is for today only, No gym today? on Home is a glass pill. King, 7 Dec 2026: 'i want the fix to go with this submission, no other submissions this week hopefully'. 266 gates run on the commit (probe-new-user-e2e passed run alone). Nothing is with Apple: 2.0.11 is READY_FOR_SALE.",
+  "requested": "2026-12-07T18:55Z"
 }
