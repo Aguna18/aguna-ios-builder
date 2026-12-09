@@ -1,4 +1,4 @@
 {
-  "why": "2.0.13 #1 (app main 4160edd): one .lproj folder per language so the App Store page lists every language instead of English only, and What's new for 2.0.13. King, 9 Dec 2026 16:29: 'whys the app store page showing as englishonly when we have 47langs'. 267 of 268 gates passed on 4160edd's tree; probe-monthly-email failed only on banner pictures not built in a fresh folder and passed once built. Nothing is with Apple: 2.0.12 is READY_FOR_SALE, 2.0.13 is PREPARE_FOR_SUBMISSION.",
-  "requested": "2026-12-09T17:35Z"
+  "why": "2.0.13 #2 (app main 4160edd): retry of #1, which stopped when App Store Connect answered POST /v1/certificates with 500 after the previous certificate 7442N78N74 (build 569, 2.0.12, READY_FOR_SALE, nothing with Apple) could not be revoked. Same app commit, nothing changed.",
+  "requested": "2026-12-09T18:01Z"
 }
