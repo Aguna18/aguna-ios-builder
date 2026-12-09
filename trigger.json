@@ -1,4 +1,4 @@
 {
-  "why": "2.0.12 #2 (app main a28dab6): 2.0.12 #1 plus AGUNA's own notification sound on every reminder (iPhone bundle, Android channel) and the review_ask journey row. King, 7 Dec 2026 19:33: 'i want the app notifications to have a sound ... everything will go in this submission'; 20:06: 'submit when done with EVERYTHING in asc'. 267 gates run on a28dab6 (probe-new-user-e2e passed run alone). Nothing is with Apple: 2.0.11 is READY_FOR_SALE, 2.0.12 is PREPARE_FOR_SUBMISSION.",
-  "requested": "2026-12-07T22:40Z"
+  "why": "2.0.13 #1 (app main 4160edd): one .lproj folder per language so the App Store page lists every language instead of English only, and What's new for 2.0.13. King, 9 Dec 2026 16:29: 'whys the app store page showing as englishonly when we have 47langs'. 267 of 268 gates passed on 4160edd's tree; probe-monthly-email failed only on banner pictures not built in a fresh folder and passed once built. Nothing is with Apple: 2.0.12 is READY_FOR_SALE, 2.0.13 is PREPARE_FOR_SUBMISSION.",
+  "requested": "2026-12-09T17:35Z"
 }
