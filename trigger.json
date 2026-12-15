@@ -1,4 +1,4 @@
 {
-  "why": "2.0.14 build 572 (app main 1ccd59f): permission prompts in all 48 languages (InfoPlist.strings), on top of 571's tracking ask and streak fixes. King, 15 Dec: 'finish everything in asc,app translation inclusive and submit'.",
-  "requested": "2026-12-15T06:40Z"
+  "why": "2.0.14 build 573 (app main 97fbe74): weight to load on the rest before a new exercise, Machine taken? on that rest, Busy gym? no longer restarts a rest, permission prompts in 48 languages. 270/271 gates green on 2abf076 plus the store-screen bless (gate passes). King, 15 Dec: 'everything goes in one submission'.",
+  "requested": "2026-12-15T09:51Z"
 }
