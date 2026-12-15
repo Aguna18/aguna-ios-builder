@@ -1,4 +1,4 @@
 {
-  "why": "2.0.14 #2 (app main c465f5c): #1 never started, GitHub never gave it a macOS runner ('The job was not acquired by Runner of type hosted'). Same app commit, nothing changed.",
-  "requested": "2026-12-14T21:10Z"
+  "why": "2.0.14 build 572 (app main 1ccd59f): permission prompts in all 48 languages (InfoPlist.strings), on top of 571's tracking ask and streak fixes. King, 15 Dec: 'finish everything in asc,app translation inclusive and submit'.",
+  "requested": "2026-12-15T06:40Z"
 }
