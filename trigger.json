@@ -1,4 +1,4 @@
 {
-  "why": "2.0.15 run 7: the watch reads today's steps itself and has a share card; build.sh reads the provisioning profile where Xcode saves it for HealthKit background delivery and the watch's HealthKit; HealthKit turned on for the watch app id in the portal. Push stays as in 576. 576 pulled on King's word, 25 Dec 14:03: 'fix it in this version, also make the step count and share card show on apple watch fix everything and submit once and for all'.",
-  "requested": "2026-12-25T14:35Z"
+  "why": "2.0.15 run 8: paywall four points (real reviews on the first screen, Continue, come-back depth from the store prices, free workout said as done), What's new names the watch steps and share card. 577 pulled on King's word, 25 Dec 15:11: 'apply those 4 points, i told you everything should go in one buid submit'.",
+  "requested": "2026-12-25T16:08Z"
 }
