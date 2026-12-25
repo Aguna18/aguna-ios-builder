@@ -1,4 +1,4 @@
 {
   "why": "2.0.15 run 11: the buy button is King's 'Start my transformation' again (King, 25 Dec 18:36: 'why tf would you remove start my transformation'). 578 pulled first; main 2e66ff6d, all gates run on that commit.",
-  "requested": "2026-12-25 run 11"
+  "requested": "2026-12-25 run 12, no macOS runner after 6 minutes on run 11"
 }
