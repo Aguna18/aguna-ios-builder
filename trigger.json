@@ -1,4 +1,4 @@
 {
-  "why": "2.0.15 (app main 3b786d50): no free trial on the paywall or in the quit-install reminders, half price card after a cancelled payment sheet, What's new for this version in every language. 272 gates: 270 green in the full run on ada5b1b7, probe-new-user-e2e green 3 of 3 alone on 3b786d50, probe-no-flat-yellow fixed on main. King, 23 Dec: 'remove the 3day free trial,back to hard paywall', 'submit for review when done with EVERYTHING in ASC'.",
-  "requested": "2026-12-24T00:10Z"
+  "why": "2.0.15 again, with push (app main 170ce2fd): the phone registers for messages we send (holiday greetings and notices), AppDelegate passes Apple's device token on, aps-environment in the entitlements with a fallback that keeps the build signing. Everything already in build 574 stays. 273 gates: 272 green in the full run on 14518592, probe-store-screens-current green after the Home screens were recaptured and blessed on 170ce2fd. King, 25 Dec 10:27: 'do the version that has proper push ... do it now and pull the version thats been waiting for review ... build and submit everythiong at once'.",
+  "requested": "2026-12-25T11:45Z"
 }
