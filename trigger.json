@@ -1,4 +1,4 @@
 {
-  "why": "2.0.15 run 15: the 20 minute home workouts open on rest days and in All Workouts, the Your week button says rest days can be changed, All Workouts cards in the premium look (King, 26 and 27 Dec). 579 pulled first on his word (27 Dec 01:46: 'pull and resubmit'); main 37a61653, all 274 gates passed on that commit.",
-  "requested": "2026-12-27 run 15"
+  "why": "2.0.15 run 16: the training-day Workout page in the All Workouts look (icon tile per day, on Suggested for you and each home session, one icon per muscle group), Start this focus on the first screen (King, 27 Dec 06:43: 'work on it now, show a preview pull and resubmit'). 580 pulled first; main 543af5c7, all 274 gates passed on that commit.",
+  "requested": "2026-12-27 run 16"
 }
